@@ -8,3 +8,5 @@ return array (
   'email' => 'andisonindustrial@gmail.com',
   'profile_image' => 'assets/uploads/profile_1770271125.png',
 );
+
+
